@@ -4,4 +4,4 @@ on: [push]
 
 jobs:
   conventional-compliance:
-    uses: wittdennis/pipelines/.github/workflows/cog-validate.yaml@7fd3b5b916dde9606a3ee76a93d47a3afbb2135b # 2.0.76
+    uses: wittdennis/pipelines/.github/workflows/cog-validate.yaml@363eb38a633df357e4a6da3b11565de4ebfb4236 # 2.0.77
