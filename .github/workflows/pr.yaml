@@ -4,7 +4,7 @@ on: [pull_request]
 
 jobs:
   build:
-    uses: wittdennis/pipelines/.github/workflows/container-image-build.yaml@6e274e27400c8b58cec58adc282e2d7a763da2d8 # 2.0.81
+    uses: wittdennis/pipelines/.github/workflows/container-image-build.yaml@8e446d0d53b7fd16ee8c748c4d39bcc0fbe05340 # 2.0.82
     with:
       image-name: homeassistant-otbr
       create-artifacts: false
