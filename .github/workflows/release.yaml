@@ -10,7 +10,7 @@ on:
 
 jobs:
   release:
-    uses: wittdennis/pipelines/.github/workflows/cog-release.yaml@ef99b33c261a3fa6eb1e37b3d1f6abab37098f00 # 2.0.83
+    uses: wittdennis/pipelines/.github/workflows/cog-release.yaml@4c337131d1401d31b45db879f9b0ce42a3dad688 # 2.0.84
     with:
       version: ${{ inputs.version }}
     secrets:
