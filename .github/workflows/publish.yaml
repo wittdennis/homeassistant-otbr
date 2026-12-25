@@ -7,7 +7,7 @@ on:
 
 jobs:
   publish:
-    uses: wittdennis/pipelines/.github/workflows/container-image-publish.yaml@a644e59daa2ef679c4f19fae70fbf1b1b9743eab # 3.0.0
+    uses: wittdennis/pipelines/.github/workflows/container-image-publish.yaml@fc377fc6823958ce61346323a924b0ad16e5d1dc # 3.0.1
     permissions:
       contents: read
       packages: write

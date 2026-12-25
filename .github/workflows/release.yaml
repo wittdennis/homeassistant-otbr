@@ -10,7 +10,7 @@ on:
 
 jobs:
   release:
-    uses: wittdennis/pipelines/.github/workflows/cog-release.yaml@a644e59daa2ef679c4f19fae70fbf1b1b9743eab # 3.0.0
+    uses: wittdennis/pipelines/.github/workflows/cog-release.yaml@fc377fc6823958ce61346323a924b0ad16e5d1dc # 3.0.1
     with:
       version: ${{ inputs.version }}
       release-app-client-id: ${{ vars.RELEASE_APP_CLIENT_ID }}
